@@ -1,0 +1,10 @@
+{
+  "name": "dsh-purge-android",
+  "version": "1.1.90",
+  "private": true,
+  "description": "dsh-purge Android/Linux installer — pure Node, zero dependency, offline",
+  "license": "Apache-2.0",
+  "bin": {
+    "dsh-purge-android": "dsh-purge-android.sh"
+  }
+}
